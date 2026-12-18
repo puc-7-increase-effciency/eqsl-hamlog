@@ -105,11 +105,11 @@
       <p class="lead">eQSL.cc に届いた eQSL を取得して、Turbo HAMLOG のログと照らし合わせ、
         受領マークをまとめて付けます。カードに書かれたグリッドや JCC/JCG も、GL・Code・QTH 欄に追記できます。</p>
       <div class="dl">
-        <a class="btn" href="eqsl-hamlog-1.0.zip" download>
+        <a class="btn" href="eqsl-hamlog-1.3.zip" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 10 6 6 6-6"/><path d="M4 20h16"/></svg>
-          ダウンロード（ver 1.0）
+          ダウンロード（ver 1.3）
         </a>
-        <span class="meta">ZIP・約 42 KB ／ Windows 10・11 ／ Python 3.10 以降が必要</span>
+        <span class="meta">ZIP・約 98 KB ／ Windows 10・11 ／ Python 3.10 以降が必要</span>
       </div>
     </div>
   </div>
@@ -152,7 +152,7 @@
       <h2>使い方</h2>
       <ol class="steps">
         <li><b>ZIP を展開して「起動.bat」をダブルクリック</b>
-          <span>フォルダはドキュメントなど好きな場所へ（Program Files の中は避けてください）。HAMLOG.hdb の場所は自動で探します。</span></li>
+          <span>フォルダはドキュメントなど好きな場所へ（Program Files の中は避けてください）。HAMLOG.hdb の場所は自動で探します。「デスクトップにショートカットを作る.bat」を実行すると、アイコン付きのショートカットからも起動できます。</span></li>
         <li><b>eQSL のコールサインとパスワードを入れて「① eQSL からダウンロード」</b>
           <span>届いている eQSL を取得します。</span></li>
         <li><b>「② 照合」</b>
@@ -201,11 +201,13 @@
       <details><summary>eQSL のパスワードはどこかに送られますか？</summary>
         <p>eQSL.cc との通信にだけ使い、ほかには送りません。「保存する」にチェックを入れたときだけ、Windows の暗号化機能（DPAPI）で暗号化してアプリのフォルダに保存します。</p></details>
       <details><summary>カード画像の一括ダウンロードが遅いのですが？</summary>
-        <p>eQSL.cc の決まりにより、カード画像は 1 枚ずつ 10 秒以上あけて取得します（1 時間に約 320 枚）。eQSL.cc は大量の一括ダウンロードを推奨していないため、必要な分だけにしてください。</p></details>
+        <p>eQSL.cc のサーバーに負担をかけないよう、カード画像は同時に複数取得せず、1 枚のダウンロードが終わるたびに 12 秒待ちます（1 時間に約 210 枚）。eQSL.cc が混雑しているときは 60 秒待ち、アクセス制限を受けたらすぐに止めます。取得済みのカードは飛ばし、止めても「前回の続き」から再開できます。eQSL.cc は大量の一括ダウンロードを推奨していないため、必要な分だけにしてください。</p></details>
+      <details><summary>QTH ごとに eQSL のアカウントを分けています</summary>
+        <p>QTH Nickname 欄に、eQSL.cc に登録した QTH の名前を入れてダウンロードしてください。一度使った名前は一覧から選べ、「前回取得以降」も QTH ごとに覚えます。カード画像は交信日でアカウントが決まるため、アカウントの交信期間が重ならないようにしておいてください。</p></details>
       <details><summary>受領マークの文字を変えたい</summary>
         <p>「受領マーク変換表…」で、今の文字を何に変えるかを自由に決められます。初期値は「空白 → E」です。</p></details>
       <details><summary>アンインストールは？</summary>
-        <p>フォルダを削除するだけです。レジストリは使っていません。</p></details>
+        <p>フォルダと、デスクトップのショートカットを削除するだけです。レジストリは使っていません。</p></details>
     </div>
   </section>
 
